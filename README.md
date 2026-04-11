@@ -162,7 +162,7 @@ This repo is a **static site**. To update what visitors see, push to `main`; Pag
 
 ## Team
 
-231CS131 · 231CS132 · 231CS133 · 231CS134 · 231CS135  
-231CS136 · 231CS137 · 231CS138 · 231CS139 · 231CS140
+241CS141 · 241CS142 · 241CS143 · 241CS144 · 241CS145  
+241CS146 · 241CS147 · 241CS148 · 241CS149 · 241CS150
 
 NITK Surathkal — Department of Computer Science and Engineering
