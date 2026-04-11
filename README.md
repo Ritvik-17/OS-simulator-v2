@@ -5,9 +5,20 @@
 
 An interactive Operating System concepts simulator built with pure HTML, CSS, and JavaScript. Visualize algorithms in real time — no frameworks, no build tools, deploys directly on GitHub Pages.
 
-**→ [Open the live website](https://rvbilimagga.github.io/OS-simulator-v2/)** (after you enable GitHub Pages — see [Deployment](#deployment))
-
 **NITK Surathkal · CSE Department · OS Lab Project**
+
+---
+
+## Live website
+
+**The simulator is online — open it in your browser:**
+
+| | |
+| :--- | :--- |
+| **URL** | **https://rvbilimagga.github.io/OS-simulator-v2/** |
+| **Quick link** | [**Click here to launch OS Simulator**](https://rvbilimagga.github.io/OS-simulator-v2/) |
+
+No install or login required; works on phone and desktop.
 
 ---
 
@@ -127,11 +138,13 @@ OS-simulator-v2/
 
 ## Deployment
 
-This repo is a **static site** — perfect for **GitHub Pages**.
+The site is **live on GitHub Pages**: [https://rvbilimagga.github.io/OS-simulator-v2/](https://rvbilimagga.github.io/OS-simulator-v2/)
 
-### Publish so others can open a link
+This repo is a **static site**. To update what visitors see, push to `main`; Pages will rebuild automatically.
 
-1. Push your code to GitHub (if you haven’t already):
+**First-time setup (forks / new clones):**
+
+1. Push to GitHub:
 
    ```bash
    git remote add origin https://github.com/RVBilimagga/OS-simulator-v2.git
@@ -139,23 +152,11 @@ This repo is a **static site** — perfect for **GitHub Pages**.
    git push -u origin main
    ```
 
-2. In the repo on GitHub: **Settings** → **Pages** (left sidebar).
+2. **Settings** → **Pages** → **Deploy from a branch** → branch **`main`**, folder **`/ (root)`** → **Save**.
 
-3. Under **Build and deployment** → **Source**, choose **Deploy from a branch**.
+3. Your site will be at `https://<username>.github.io/<repo-name>/` (this project: link above).
 
-4. Set **Branch** to `main` and folder **`/ (root)`**, then **Save**.
-
-5. After a minute or two, the site will be live at:
-
-   **https://rvbilimagga.github.io/OS-simulator-v2/**
-
-Share that URL — anyone can open it without installing anything.
-
-> **Note:** The repository must be **public** (or you need GitHub Enterprise for private Pages). If the link shows 404, wait for the first Pages build to finish and hard-refresh.
-
-### Other hosts
-
-You can also drag-and-drop the project folder to **Netlify**, **Vercel**, or **Cloudflare Pages** for another URL.
+**Other hosts:** You can also deploy the same folder to Netlify, Vercel, or Cloudflare Pages.
 
 ---
 
