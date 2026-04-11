@@ -1,6 +1,11 @@
 # OS Simulator
 
+[![Live site](https://img.shields.io/badge/Live%20site-GitHub%20Pages-1f883d?style=flat-square&logo=github)](https://rvbilimagga.github.io/OS-simulator-v2/)
+[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/RVBilimagga/OS-simulator-v2)
+
 An interactive Operating System concepts simulator built with pure HTML, CSS, and JavaScript. Visualize algorithms in real time — no frameworks, no build tools, deploys directly on GitHub Pages.
+
+**→ [Open the live website](https://rvbilimagga.github.io/OS-simulator-v2/)** (after you enable GitHub Pages — see [Deployment](#deployment))
 
 **NITK Surathkal · CSE Department · OS Lab Project**
 
@@ -39,22 +44,27 @@ An interactive Operating System concepts simulator built with pure HTML, CSS, an
 
 ## Getting Started
 
-No installation required. Open `index.html` in any modern browser.
+No installation required. Open `index.html` in any modern browser, or clone and run a local server.
 
 ```bash
-git clone https://github.com/your-username/os-simulator.git
-cd os-simulator
-# Open index.html directly, or serve with any static server:
+git clone https://github.com/RVBilimagga/OS-simulator-v2.git
+cd OS-simulator-v2
+
+# Option A — open index.html directly in your browser
+
+# Option B — local static server (recommended)
 python3 -m http.server 8080
-# then visit http://localhost:8080
+# Visit http://localhost:8080
 ```
+
+On Windows, you can use `python -m http.server 8080` if `python3` is not available.
 
 ---
 
 ## Project Structure
 
 ```
-os-simulator/
+OS-simulator-v2/
 ├── index.html                    # Landing page
 ├── style.css                     # Landing page styles
 ├── main.js                       # Module registry + rendering
@@ -117,14 +127,35 @@ os-simulator/
 
 ## Deployment
 
-The project is a static site — push to any branch and enable GitHub Pages.
+This repo is a **static site** — perfect for **GitHub Pages**.
 
-```bash
-git push origin main
-# Enable GitHub Pages in repo Settings → Pages → Deploy from branch
-```
+### Publish so others can open a link
 
-Or deploy to Netlify, Vercel, Cloudflare Pages — drag and drop the folder.
+1. Push your code to GitHub (if you haven’t already):
+
+   ```bash
+   git remote add origin https://github.com/RVBilimagga/OS-simulator-v2.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+2. In the repo on GitHub: **Settings** → **Pages** (left sidebar).
+
+3. Under **Build and deployment** → **Source**, choose **Deploy from a branch**.
+
+4. Set **Branch** to `main` and folder **`/ (root)`**, then **Save**.
+
+5. After a minute or two, the site will be live at:
+
+   **https://rvbilimagga.github.io/OS-simulator-v2/**
+
+Share that URL — anyone can open it without installing anything.
+
+> **Note:** The repository must be **public** (or you need GitHub Enterprise for private Pages). If the link shows 404, wait for the first Pages build to finish and hard-refresh.
+
+### Other hosts
+
+You can also drag-and-drop the project folder to **Netlify**, **Vercel**, or **Cloudflare Pages** for another URL.
 
 ---
 
