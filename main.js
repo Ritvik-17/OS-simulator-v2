@@ -16,6 +16,7 @@ const ICONS = {
   'virtual-memory': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="6" y="8" width="5" height="8"/><rect x="13" y="8" width="5" height="8"/></svg>',
   'thread-scheduling': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>',
   'cache-simulation': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>',
+  'raid-simulator': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>',
 };
 
 const MODULES = [
@@ -29,6 +30,7 @@ const MODULES = [
   { id:'disk-scheduling',   icon: ICONS['disk-scheduling'],   title:'Disk Scheduling',         cat:'Storage', catColor:'green',  desc:'Visualize FCFS, SSTF, SCAN, C-SCAN, and LOOK head movement.', tags:['SSTF','SCAN'], type:'core' },
   { id:'file-allocation',   icon: ICONS['file-allocation'],   title:'File Allocation',         cat:'Storage', catColor:'cyan',   desc:'Allocate disk blocks using Contiguous, Linked, and Indexed methods. See how each strategy places blocks across the disk.', tags:['Indexed','Linked'], type:'core' },
   { id:'file-organization', icon: ICONS['file-organization'], title:'File Organization',       cat:'Storage', catColor:'blue',   desc:'Visualize Sequential, ISAM, Hashed, and B-Tree search organization.', tags:['ISAM','Hash'], type:'core' },
+  { id:'raid-simulator',    icon: ICONS['raid-simulator'],    title:'RAID Simulator',          cat:'Storage', catColor:'green',  desc:'Visualize and simulate Redundant Array of Independent Disks (RAID). Explore striping, mirroring, parity, disk failures, and array rebuilds.', tags:['RAID 0','RAID 1','RAID 5','RAID 10'], type:'core' },
   { id:'ipc',               icon: ICONS.ipc,                  title:'Inter-Process Comm.',     cat:'Process', catColor:'orange', desc:'Simulate Pipes, Message Queues, Shared Memory, and Signals between concurrent processes.', tags:['Pipe','MQ','SHM'], type:'extra' },
   { id:'cli',               icon: ICONS.cli,                  title:'Command Line Interface',  cat:'System',  catColor:'green',  desc:'A simulated Unix shell with history and navigation.', tags:['Shell','Unix'], type:'extra' },
   { id:'rtos',              icon: ICONS.rtos,                 title:'Real-Time OS',            cat:'Process', catColor:'red',    desc:'Schedule periodic real-time tasks using EDF, Rate Monotonic, and LLF. Verify schedulability and detect deadline misses.', tags:['EDF','RM','LLF'], type:'extra' },
